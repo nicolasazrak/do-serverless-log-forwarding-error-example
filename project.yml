@@ -8,4 +8,5 @@ packages:
           timeout: 3000
           memory: 512
         environment:
+          # If I uncomment the following line the initialization of the function fails
           # LOG_DESTINATIONS: '[{"logtail":{"token":"MY-TOKEN"}}]'
