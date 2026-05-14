@@ -1,0 +1,13 @@
+{
+  "name": "pdf-service-v2-do-sign",
+  "private": true,
+  "packageManager": "pnpm@10.16.1",
+  "type": "module",
+  "main": "dist/src/do.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node build.mjs"
+  },
+  "dependencies": {
+    "@libpdf/core": "^0.3.4"
+  }
+}

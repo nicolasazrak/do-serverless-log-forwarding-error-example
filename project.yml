@@ -1,0 +1,11 @@
+packages:
+  - name: default
+    functions:
+      - name: pdf-sign
+        runtime: nodejs:24
+        web: true
+        limits:
+          timeout: 3000
+          memory: 512
+        environment:
+          # LOG_DESTINATIONS: '[{"logtail":{"token":"MY-TOKEN"}}]'
